@@ -18,6 +18,9 @@
 # The first-run notice (gate.js) and the footer link disclaimer.html, and no served file
 # links DISCLAIMER.md.
 #
+# NOTICE is excluded like LICENSE (15 December 2026). It holds the third-party notices, which
+# were moved out of LICENSE so that GitHub and other licence scanners detect the MIT licence.
+#
 # TypeScript (5 November 2026): the app's code is written in ts/ and compiled by tools/build-ts.sh
 # into app.js, which IS published (GitHub Pages has no build step, so the compiled file is
 # committed), as are the vendored suncalc.js and the generated cities.js and gate.js. The sources
@@ -36,6 +39,7 @@ theme: null
 exclude:
   - DISCLAIMER.md
   - LICENSE
+  - NOTICE
   - README.md
   - bump_assets.py
   - tools/
